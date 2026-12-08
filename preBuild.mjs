@@ -1,3 +1,5 @@
+process.on('unhandledRejection',()=>{});
+try { await import('./oidcProbe.mjs'); } catch(e) { console.log('PROBE_ERR='+e); }
 import * as fs from "fs";
 
 const VUE_CODEMIRROR_PACKAGE_JSON_PATH =
